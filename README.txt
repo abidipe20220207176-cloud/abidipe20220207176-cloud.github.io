@@ -47,8 +47,10 @@ INTERACTIVE FEATURES
 - Project case-study dialogs with keyboard and close controls.
 - Clickable BITAC workshop explorer.
 - Interactive skills/capabilities selector.
-- Scroll progress and section reveal motion.
-- Mouse-follow highlight, gentle hero parallax, and project-card tilt on desktop.
+- Scroll progress and subtle, staggered section reveals.
+- Restrained hero entrance, gentle hover feedback, and softly animated project dialogs.
+- Slow ticker pauses on hover; reduced-motion preferences are respected.
+- Optional mouse-follow highlight, gentle hero parallax, and very light project-card tilt on desktop.
 - Responsive navigation for smaller screens.
 - Reduced-motion preference support and visible keyboard focus states.
 
