@@ -3,175 +3,236 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10130f">
-  <meta name="description" content="Abid Faisal — analytical researcher, engineering student and aspiring Open-Source Intelligence Analyst. Explore selected work, research and approach.">
-  <title>Abid Faisal — Research. Verify. Understand.</title>
+  <meta name="theme-color" content="#f3f0e8">
+  <meta name="description" content="The personal portfolio of Abid Faisal — Industrial and Production Engineering student exploring research, manufacturing, data, and product development.">
+  <title>Abid Faisal — Personal Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
-<body>
-  <div class="reading-progress" aria-hidden="true"><span></span></div>
+<body data-theme="light">
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
   <div class="cursor-glow" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
 
   <header class="site-header">
-    <a class="identity" href="#home" aria-label="Abid Faisal, home">
-      <span class="identity-mark">AF<span>·</span></span>
-      <span class="identity-name">ABID FAISAL<small>RESEARCH & INTELLIGENCE</small></span>
-    </a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <a class="brand" href="#home" aria-label="Abid Faisal home">AF<span>.</span></a>
     <nav class="main-nav" aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#work">Selected work</a>
-      <a href="#approach">Approach</a>
-      <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
     </nav>
+    <div class="header-actions">
+      <span class="availability"><i></i> OPEN TO IDEAS</span>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 15.5A8.8 8.8 0 0 1 8.5 3.6 9 9 0 1 0 20.4 15.5Z"/></svg>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="hero-grid" aria-hidden="true"></div>
+    <section class="hero section-shell" id="home">
       <div class="hero-copy">
-        <div class="status-line"><span class="status-dot"></span> OPEN TO OPPORTUNITIES <i></i> BANGLADESH</div>
-        <p class="hero-pretitle">ANALYTICAL RESEARCHER <span>／</span> ASPIRING OSINT ANALYST</p>
-        <h1>I LOOK<br>BEYOND THE<br><em>OBVIOUS<span>.</span></em></h1>
-        <p class="hero-description">I’m Abid Faisal — a curious, research-driven problem solver who enjoys tracing information, testing assumptions, and turning complex material into clear understanding.</p>
-        <div class="hero-buttons">
-          <a class="button button-lime" href="#work">Explore my work <span>↘</span></a>
-          <a class="underlined-link" href="#about">A little about me <span>↗</span></a>
+        <div class="eyebrow reveal"><span class="eyebrow-line"></span> INDUSTRIAL &amp; PRODUCTION ENGINEERING <span class="eyebrow-dot">•</span> AUST</div>
+        <h1 class="hero-title reveal">I make sense<br>of <span class="scribble-word">complex</span><br>things<span class="title-period">.</span></h1>
+        <p class="hero-intro reveal">I'm <strong>Abid Faisal</strong> — an engineering student drawn to the space where data, real-world processes, and practical ideas meet.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-dark magnetic" href="#work">Explore my work <span class="button-arrow">↘</span></a>
+          <a class="text-link" href="#about">A little about me <span>↓</span></a>
         </div>
-        <div class="hero-footnote"><span>01 / PERSONAL PORTFOLIO</span><span>BUILT AROUND CURIOSITY & EVIDENCE</span></div>
+        <div class="hero-footnote reveal"><span class="tiny-star">✳</span> CURIOUS ABOUT HOW THINGS WORK — AND HOW THEY CAN WORK BETTER.</div>
       </div>
 
-      <div class="hero-portrait" data-parallax>
-        <div class="portrait-halo"></div>
-        <div class="portrait-vertical">ABID FAISAL&nbsp; · &nbsp;RESEARCH / INTELLIGENCE</div>
-        <div class="portrait-image"><img src="assets/abid-faisal.webp" alt="Portrait of Abid Faisal"></div>
-        <div class="portrait-shade"></div>
-        <div class="portrait-crosshair crosshair-one">+</div><div class="portrait-crosshair crosshair-two">+</div>
-        <div class="portrait-caption"><span>SUBJECT / 001</span><strong>ABID FAISAL</strong><span>THE PERSON BEHIND THE RESEARCH</span></div>
-        <div class="scan-line"></div>
+      <div class="hero-art reveal" id="heroArt">
+        <div class="art-topline"><span>PERSONAL PORTFOLIO / 01</span><span>DHaka, BD</span></div>
+        <div class="portrait-backdrop"></div>
+        <div class="portrait-frame" id="portraitFrame">
+          <img src="assets/abid-faisal.webp" alt="Portrait of Abid Faisal">
+          <div class="portrait-caption"><span>ABID FAISAL</span><span>IPE / AUST</span></div>
+        </div>
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <button class="orbit-label orbit-research" data-open-project="research" type="button"><span>↗</span> RESEARCH</button>
+        <button class="orbit-label orbit-industry" data-open-project="bitac" type="button"><span>↗</span> INDUSTRY</button>
+        <button class="orbit-label orbit-product" data-open-project="pocket" type="button"><span>↗</span> PRODUCT</button>
+        <div class="art-stamp"><span>THINK</span><b>+</b><span>MAKE</span><b>+</b><span>IMPROVE</span></div>
+        <div class="art-index">01 <i>/</i> 04</div>
       </div>
-      <div class="hero-side-note">INFORMATION IS EVERYWHERE.<br>INSIGHT TAKES WORK.</div>
-      <a class="scroll-cue" href="#about"><span class="scroll-cue-line"></span> SCROLL TO EXPLORE</a>
-      <div class="hero-coordinate">BANGLADESH <span>／</span> OSINT FOCUS</div>
+      <a class="scroll-cue" href="#work"><span class="scroll-cue-line"></span> SCROLL TO EXPLORE</a>
     </section>
 
-    <section class="ticker" aria-label="Areas of focus">
+    <div class="ticker" aria-label="Areas of interest">
       <div class="ticker-track">
-        <span>OPEN-SOURCE RESEARCH</span><b>✳</b><span>INFORMATION VERIFICATION</span><b>✳</b><span>DATA & PATTERN ANALYSIS</span><b>✳</b><span>INTELLIGENCE REPORTING</span><b>✳</b>
-        <span>OPEN-SOURCE RESEARCH</span><b>✳</b><span>INFORMATION VERIFICATION</span><b>✳</b><span>DATA & PATTERN ANALYSIS</span><b>✳</b><span>INTELLIGENCE REPORTING</span><b>✳</b>
+        <span>RESEARCH</span><b>✳</b><span>MANUFACTURING</span><b>✳</b><span>DATA</span><b>✳</b><span>PRODUCT THINKING</span><b>✳</b><span>CONTINUOUS IMPROVEMENT</span><b>✳</b>
+        <span>RESEARCH</span><b>✳</b><span>MANUFACTURING</span><b>✳</b><span>DATA</span><b>✳</b><span>PRODUCT THINKING</span><b>✳</b><span>CONTINUOUS IMPROVEMENT</span><b>✳</b>
       </div>
+    </div>
+
+    <section class="work-section section-shell" id="work">
+      <div class="section-heading reveal">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> SELECTED WORK / 02</div>
+          <h2>Things I've<br><span class="serif-italic">put into motion.</span></h2>
+        </div>
+        <p class="section-aside">Different settings. One common thread: understanding a problem, working through the details, and making something useful.</p>
+      </div>
+
+      <div class="workbench reveal" id="workbench">
+        <div class="work-tabs" role="tablist" aria-label="Select a project">
+          <button class="work-tab active" id="tab-research" role="tab" aria-selected="true" aria-controls="project-research" data-project-tab="research" type="button">
+            <span class="tab-number">01</span><span class="tab-copy"><b>Heart sound research</b><small>Research / Deep learning</small></span><span class="tab-arrow">↗</span>
+          </button>
+          <button class="work-tab" id="tab-bitac" role="tab" aria-selected="false" aria-controls="project-bitac" data-project-tab="bitac" type="button">
+            <span class="tab-number">02</span><span class="tab-copy"><b>BITAC attachment</b><small>Industry / Manufacturing</small></span><span class="tab-arrow">↗</span>
+          </button>
+          <button class="work-tab" id="tab-pocket" role="tab" aria-selected="false" aria-controls="project-pocket" data-project-tab="pocket" type="button">
+            <span class="tab-number">03</span><span class="tab-copy"><b>PocketPresenter</b><small>Product / Development</small></span><span class="tab-arrow">↗</span>
+          </button>
+          <div class="work-tab-note"><span class="live-dot"></span> SELECT A PROJECT TO EXPLORE</div>
+        </div>
+
+        <div class="project-stage">
+          <article class="project-panel active" id="project-research" role="tabpanel" aria-labelledby="tab-research" data-project-panel="research">
+            <div class="project-visual research-visual">
+              <div class="visual-label">RESEARCH NOTE / 001</div>
+              <div class="wave-graphic" aria-hidden="true">
+                <svg viewBox="0 0 620 230" preserveAspectRatio="none"><path class="wave-muted" d="M0 116 H620"/><path class="wave-main" d="M0 116 L34 116 49 110 61 122 73 116 94 116 108 103 119 130 132 116 151 116 165 84 177 151 190 116 208 116 222 107 234 126 248 116 268 116 282 64 296 166 310 116 327 116 340 99 354 135 369 116 392 116 405 106 417 125 431 116 456 116 470 89 483 145 497 116 520 116 534 104 548 128 561 116 620 116"/></svg>
+                <div class="wave-axis"><span>PCG SIGNAL</span><span>TIME →</span></div>
+              </div>
+              <div class="visual-bottom"><span>LISTEN</span><span>01 — 03</span></div>
+              <div class="visual-orbit">DATA<br>→<br>INSIGHT</div>
+            </div>
+            <div class="project-description">
+              <div class="project-meta"><span>01 / RESEARCH</span><span>TEAM PROJECT · 3 MEMBERS</span></div>
+              <h3>Listening for<br>the <em>signal.</em></h3>
+              <p>A research project exploring heart murmur detection from phonocardiogram (PCG) recordings. I work with signal-processing and deep-learning methods to turn heart sounds into data a model can learn from.</p>
+              <div class="project-detail-line"><span>MY FOCUS</span><b>Mel-spectrograms · 2D CNN · Patient-level evaluation</b></div>
+              <div class="project-detail-line"><span>METHODS</span><b>Python · Design of Experiments · ANOVA · t-tests</b></div>
+              <div class="project-footer"><span class="project-tag">ONGOING RESEARCH</span><span class="project-index">01 <i>/</i> 03</span></div>
+            </div>
+          </article>
+
+          <article class="project-panel" id="project-bitac" role="tabpanel" aria-labelledby="tab-bitac" data-project-panel="bitac" hidden>
+            <div class="project-visual bitac-visual">
+              <div class="visual-label">INDUSTRIAL ATTACHMENT / FEB 2025</div>
+              <div class="factory-art" aria-hidden="true">
+                <div class="factory-grid"></div>
+                <div class="factory-roof"></div>
+                <div class="factory-building"><i></i><i></i><i></i><i></i><div class="factory-door"></div></div>
+                <div class="factory-crane"><span></span><i></i></div>
+                <div class="factory-floor"></div>
+                <div class="factory-caption">FROM PROCESS<br>TO PERSPECTIVE</div>
+              </div>
+              <div class="visual-bottom"><span>BITAC / DHAKA</span><span>02 — 03</span></div>
+              <div class="workshop-count"><strong>15</strong><span>WORKSHOPS<br>EXPLORED</span></div>
+            </div>
+            <div class="project-description">
+              <div class="project-meta"><span>02 / INDUSTRY</span><span>INDUSTRIAL ATTACHMENT · 2025</span></div>
+              <h3>Learning from<br>the <em>factory floor.</em></h3>
+              <p>At the Bangladesh Industrial Technical Assistance Centre (BITAC), I connected engineering concepts with real manufacturing environments — observing how machines, people, safety, and process flow come together.</p>
+              <div class="project-detail-line"><span>EXPERIENCE</span><b>15 specialized workshops · Factory operations</b></div>
+              <div class="project-detail-line"><span>CAPSTONE</span><b>Technical presentation on modern manufacturing systems</b></div>
+              <div class="workshop-explorer">
+                <span class="mini-label">EXPLORE WORKSHOP EXPOSURE</span>
+                <div class="workshop-buttons" role="group" aria-label="BITAC workshop areas">
+                  <button class="workshop-chip active" data-workshop="cnc" type="button">CNC</button>
+                  <button class="workshop-chip" data-workshop="machining" type="button">Machining</button>
+                  <button class="workshop-chip" data-workshop="foundry" type="button">Foundry</button>
+                  <button class="workshop-chip" data-workshop="heat" type="button">Heat treatment</button>
+                </div>
+                <p class="workshop-detail" id="workshopDetail" aria-live="polite">Exposure to high-precision CNC environments and the role of programmed machining in modern production.</p>
+              </div>
+              <div class="project-footer"><span class="project-tag">TECHNICAL CERTIFICATION COMPLETED</span><span class="project-index">02 <i>/</i> 03</span></div>
+            </div>
+          </article>
+
+          <article class="project-panel" id="project-pocket" role="tabpanel" aria-labelledby="tab-pocket" data-project-panel="pocket" hidden>
+            <div class="project-visual pocket-visual">
+              <div class="visual-label">PRODUCT DEVELOPMENT / 003</div>
+              <div class="device-scene" aria-hidden="true">
+                <div class="device-shadow"></div>
+                <div class="device-body"><div class="device-screen"><div class="screen-top"><span>POCKET / 01</span><span>PDF</span></div><div class="screen-lines"><i></i><i></i><i></i></div><div class="screen-mark">P.</div><div class="screen-bottom">PRESENTATION MODE</div></div><div class="device-button left">‹</div><div class="device-button right">›</div><div class="device-port"></div></div>
+                <div class="device-remote"><span>◀</span><i></i><span>▶</span></div>
+                <div class="device-note">NO LAPTOP.<br>NO INTERNET.<br>JUST PRESENT.</div>
+              </div>
+              <div class="visual-bottom"><span>AUST / PROJECT DEVELOPMENT LAB</span><span>03 — 03</span></div>
+              <div class="device-sticker">DESIGN<br>FOR USE ✳</div>
+            </div>
+            <div class="project-description">
+              <div class="project-meta"><span>03 / PRODUCT DEVELOPMENT</span><span>ACADEMIC PROJECT</span></div>
+              <h3>A simpler way<br>to <em>present.</em></h3>
+              <p>PocketPresenter is a compact, offline PDF slide-display concept designed to make classroom and professional presentations easier without carrying a laptop. The project brought user research, product thinking, and physical prototyping together.</p>
+              <div class="project-detail-line"><span>DESIGN</span><b>Standalone PDF display · Projector connection · Remote navigation</b></div>
+              <div class="project-detail-line"><span>BUILD</span><b>3D-printed enclosure · Low-cost product direction</b></div>
+              <div class="project-footer"><span class="project-tag">PRODUCT CONCEPT / PROTOTYPE</span><span class="project-index">03 <i>/</i> 03</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="work-hint reveal"><span>↖</span> Try the project selector. Each one opens a different part of my journey.</div>
     </section>
 
-    <section class="intro-section section-pad" id="about">
-      <div class="section-kicker"><span>01 / WHO I AM</span><i></i><span>THE PERSON, NOT JUST THE PROFILE</span></div>
-      <div class="intro-layout">
-        <div class="intro-statement reveal-up">
-          <p class="eyebrow">A MINDSET BUILT AROUND QUESTIONS</p>
-          <h2>Curiosity gets me started.<br><em>Evidence takes me further.</em></h2>
-        </div>
-        <div class="intro-copy reveal-up delay-1">
-          <p class="large-copy">I like understanding how things connect — what happened, what supports it, what is missing, and what can actually be concluded.</p>
-          <p>That instinct has shaped the way I approach my academic work. I enjoy taking a complex problem, breaking it into smaller questions, working carefully through the information, and making the result understandable to someone else.</p>
-          <p>Now I’m bringing that same discipline to open-source intelligence: learning how to find useful public information, evaluate its reliability, connect evidence responsibly, and communicate an assessment clearly.</p>
-          <div class="signature-line"><span>MY WORKING PRINCIPLE</span><strong>Stay curious. Check twice. Be precise.</strong></div>
-        </div>
+    <section class="about-section section-shell" id="about">
+      <div class="about-top reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE CONTEXT / 03</div>
+        <h2>More than a<br><span class="serif-italic">major or a title.</span></h2>
       </div>
-      <div class="traits-row reveal-up">
-        <div class="trait"><span>01</span><strong>Question-led</strong><small>I want to understand the problem before chasing an answer.</small></div>
-        <div class="trait"><span>02</span><strong>Analytical</strong><small>I look for structure, patterns, and explanations in complex information.</small></div>
-        <div class="trait"><span>03</span><strong>Detail-aware</strong><small>Context, source quality, and small inconsistencies matter.</small></div>
-        <div class="trait"><span>04</span><strong>Responsible</strong><small>Accuracy and respect for privacy are part of good research.</small></div>
-      </div>
-    </section>
-
-    <section class="work-section section-pad" id="work">
-      <div class="section-kicker light-kicker"><span>02 / SELECTED WORK</span><i></i><span>PROJECTS THAT SHOW HOW I THINK</span></div>
-      <div class="work-heading reveal-up"><h2>Not just what I know.<br><em>What I’ve worked on.</em></h2><p>My projects sit at the intersection of research, technical problem-solving, and communication. Each one has taught me to ask better questions and work more systematically.</p></div>
-
-      <article class="project project-featured reveal-up">
-        <div class="project-art thesis-art">
-          <div class="art-topline"><span>RESEARCH / 001</span><span>IN PROGRESS</span></div>
-          <div class="signal-stage">
-            <div class="signal-label signal-label-a">PCG SIGNAL</div>
-            <svg viewBox="0 0 800 350" preserveAspectRatio="none" aria-label="Stylized phonocardiogram waveform illustration">
-              <defs><linearGradient id="signalGradient" x1="0" x2="1"><stop offset="0" stop-color="#b4f06a" stop-opacity=".18"/><stop offset=".5" stop-color="#b4f06a"/><stop offset="1" stop-color="#b4f06a" stop-opacity=".2"/></linearGradient></defs>
-              <path class="signal-grid" d="M0 50H800M0 100H800M0 150H800M0 200H800M0 250H800M0 300H800M80 0V350M180 0V350M280 0V350M380 0V350M480 0V350M580 0V350M680 0V350M780 0V350"/>
-              <path class="signal-path" d="M0 178 L30 178 L40 172 L50 184 L65 178 L90 178 L103 155 L113 200 L124 176 L143 178 L170 178 L185 170 L198 187 L211 178 L238 178 L250 150 L264 205 L276 176 L295 178 L320 178 L333 168 L346 190 L360 178 L386 178 L399 153 L413 201 L426 177 L446 178 L472 178 L484 168 L498 190 L512 178 L538 178 L550 145 L565 208 L577 176 L600 178 L625 178 L639 169 L652 188 L666 178 L690 178 L704 151 L718 203 L730 177 L750 178 L800 178"/>
-              <path class="signal-path signal-path-secondary" d="M0 235 C65 220 70 248 135 235 S205 220 270 235 S340 251 405 235 S475 219 540 235 S610 250 675 235 S745 222 800 235"/>
-            </svg>
-            <div class="signal-label signal-label-b">FEATURE SPACE / MEL</div>
+      <div class="about-grid">
+        <div class="about-story reveal">
+          <div class="quote-mark">“</div>
+          <p class="about-lead">I like understanding <span>why</span> something works — then finding a way to make it work better.</p>
+          <p class="about-body">I'm currently studying Industrial and Production Engineering at Ahsanullah University of Science and Technology. The field has given me a way to look at systems as a whole: people, materials, information, machines, and the decisions that connect them.</p>
+          <p class="about-body">My interests keep moving between the analytical and the practical. One day that might mean exploring a dataset; another, studying a manufacturing process or shaping an idea into a physical product. I enjoy the learning that happens in between.</p>
+          <div class="about-signature"><span>ABID FAISAL</span><i>Industrial &amp; Production Engineering / AUST</i></div>
+        </div>
+        <div class="approach-card reveal">
+          <div class="approach-head"><span>MY WAY OF WORKING</span><span>04 STEPS</span></div>
+          <h3>How I approach<br>a challenge<span>.</span></h3>
+          <p class="approach-instruction">Select a step to see how I think through a problem.</p>
+          <div class="approach-steps" role="tablist" aria-label="Problem-solving steps">
+            <button class="approach-step active" role="tab" aria-selected="true" data-step="observe" type="button"><span>01</span> Observe <b>↗</b></button>
+            <button class="approach-step" role="tab" aria-selected="false" data-step="analyze" type="button"><span>02</span> Analyze <b>↗</b></button>
+            <button class="approach-step" role="tab" aria-selected="false" data-step="build" type="button"><span>03</span> Build <b>↗</b></button>
+            <button class="approach-step" role="tab" aria-selected="false" data-step="improve" type="button"><span>04</span> Improve <b>↗</b></button>
           </div>
-          <div class="art-bottomline"><span>TIME-DOMAIN → TIME-FREQUENCY</span><span>FIG. 01</span></div>
-          <div class="art-orbit"></div>
-        </div>
-        <div class="project-copy">
-          <div class="project-index"><span>01</span><span>ACADEMIC THESIS / DEEP LEARNING</span></div>
-          <h3>Listening for patterns.<br><em>Learning from signals.</em></h3>
-          <p class="project-lead">Patient-level heart murmur detection using phonocardiogram recordings and deep learning.</p>
-          <p>My ongoing B.Sc. thesis explores how heart sound recordings can be transformed into Mel-spectrogram representations and analysed using a 2D convolutional neural network. The work involves building a patient-aware data pipeline, handling recordings across auscultation locations, and evaluating decisions at both recording-location and patient levels.</p>
-          <div class="project-meta-grid"><div><span>DATA</span><strong>CirCor DigiScope PCG</strong></div><div><span>APPROACH</span><strong>Mel-spectrogram + 2D CNN</strong></div><div><span>FOCUS</span><strong>Patient-level evaluation</strong></div><div><span>COMPARISON</span><strong>Mean vs. majority voting</strong></div></div>
-          <div class="tag-list"><span>Python</span><span>Signal processing</span><span>Librosa</span><span>TensorFlow / Keras</span><span>Evaluation design</span></div>
-          <div class="project-note"><span class="note-dot"></span> ONGOING RESEARCH — RESULTS NOT YET CLAIMED</div>
-        </div>
-      </article>
-
-      <div class="project-pair">
-        <article class="project-card pocket-card reveal-up">
-          <div class="card-art pocket-art"><div class="card-art-label">PRODUCT DEVELOPMENT / 002</div><div class="device-scene"><div class="device-shadow"></div><div class="device"><div class="device-screen"><span>01</span><i></i><b>POCKET<br>PRESENTER</b><small>OFFLINE SLIDE DISPLAY</small></div><div class="device-button"></div></div><div class="device-remote"><i></i><i></i><i></i></div></div><div class="card-art-foot">USER NEEDS → PRODUCT CONCEPT</div></div>
-          <div class="project-card-copy"><div class="project-index"><span>02</span><span>COURSE PROJECT</span></div><h3>PocketPresenter</h3><p>A compact, offline slide-display concept developed around a practical user problem: presenting without carrying and setting up a laptop every time.</p><div class="survey-callout"><strong>70</strong><span>survey responses explored to understand user needs and validate the problem.</span></div><p class="project-small">I worked with survey insights, user requirements, product constraints, and concept development — connecting what people said they needed to a practical solution.</p><div class="tag-list"><span>User research</span><span>Requirements analysis</span><span>Product thinking</span></div></div>
-        </article>
-
-        <article class="project-card osint-card reveal-up delay-1">
-          <div class="card-art osint-art"><div class="card-art-label">INDEPENDENT PRACTICE / 003</div><div class="intel-screen"><div class="intel-screen-top"><span>OPEN SOURCE REVIEW</span><span class="live-pill">PRACTICE</span></div><div class="intel-query"><span>QUERY</span><b>PUBLIC CLAIM / VERIFY</b><i>↗</i></div><div class="intel-source"><span class="source-icon">W</span><div><b>Source A</b><small>Origin and publication context</small></div><span class="source-check">✓</span></div><div class="intel-source"><span class="source-icon source-icon-alt">N</span><div><b>Source B</b><small>Independent corroboration</small></div><span class="source-check">✓</span></div><div class="intel-verdict"><span>ASSESSMENT</span><b>Evidence reviewed</b><small>Confidence and limitations recorded</small></div></div><div class="card-art-foot">TRACE · COMPARE · ASSESS</div></div>
-          <div class="project-card-copy"><div class="project-index"><span>03</span><span>PERSONAL PRACTICE</span></div><h3>Open-source verification workflow</h3><p>A practice framework for reviewing a public claim without jumping to conclusions. It maps the steps from defining a question to documenting sources and communicating confidence.</p><div class="mini-flow"><span>Question</span><i>→</i><span>Sources</span><i>→</i><span>Corroborate</span><i>→</i><span>Assess</span></div><p class="project-small">This is a demonstration of my intended research method, not a claim of professional intelligence assignments.</p><div class="tag-list"><span>Source evaluation</span><span>Verification</span><span>Analytical writing</span></div></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="capability-section section-pad" id="capabilities">
-      <div class="section-kicker"><span>03 / WHAT I BRING</span><i></i><span>SKILLS & WORKING STRENGTHS</span></div>
-      <div class="capability-layout">
-        <div class="capability-heading reveal-up"><h2>Technical curiosity.<br><em>Human judgement.</em></h2><p>I’m comfortable learning unfamiliar tools, working through technical detail, and communicating what the work means. I value sound judgement just as much as the tools used to support it.</p><a class="underlined-link dark-link" href="#approach">See how I work <span>↘</span></a></div>
-        <div class="capability-list">
-          <div class="capability-item reveal-up"><span>01</span><div><h3>Research & discovery</h3><p>Turning broad questions into focused research tasks and finding relevant information.</p></div><b>↗</b></div>
-          <div class="capability-item reveal-up"><span>02</span><div><h3>Source evaluation mindset</h3><p>Looking at provenance, context, dates, corroboration, and gaps before accepting a claim.</p></div><b>↗</b></div>
-          <div class="capability-item reveal-up"><span>03</span><div><h3>Data & computational analysis</h3><p>Using Python-based workflows, structured data, and machine-learning methods to investigate patterns.</p></div><b>↗</b></div>
-          <div class="capability-item reveal-up"><span>04</span><div><h3>Clear reporting</h3><p>Documenting methods and communicating technical findings in an understandable way.</p></div><b>↗</b></div>
-          <div class="capability-item reveal-up"><span>05</span><div><h3>Privacy & OPSEC awareness</h3><p>Respecting lawful boundaries, minimising personal data, and thinking carefully about digital exposure.</p></div><b>↗</b></div>
+          <div class="approach-output" aria-live="polite"><div class="output-icon" id="approachIcon">◎</div><p id="approachText">Start with the real situation. Ask questions, listen to people involved, and understand the process before jumping to a solution.</p></div>
         </div>
       </div>
-      <div class="toolbelt reveal-up"><span>TOOLS & TECH I WORK WITH</span><div class="toolbelt-items"><b>PYTHON</b><b>LIBROSA</b><b>TENSORFLOW</b><b>KERAS</b><b>PANDAS</b><b>MS OFFICE</b></div></div>
-    </section>
 
-    <section class="approach-section section-pad" id="approach">
-      <div class="section-kicker light-kicker"><span>04 / HOW I THINK</span><i></i><span>THE WORKFLOW BEHIND THE WORK</span></div>
-      <div class="approach-top reveal-up"><h2>Good intelligence<br>starts with <em>good questions.</em></h2><p>I approach research as a process — not a hunt for confirmation. Every stage should leave a clear trail from the question to the conclusion.</p></div>
-      <div class="process-line" aria-label="Research process">
-        <div class="process-step reveal-up"><span class="process-number">01</span><div class="process-node"></div><h3>Frame</h3><p>What exactly needs to be understood?</p></div>
-        <div class="process-step reveal-up delay-1"><span class="process-number">02</span><div class="process-node"></div><h3>Find</h3><p>Where could relevant, lawful public information exist?</p></div>
-        <div class="process-step reveal-up delay-2"><span class="process-number">03</span><div class="process-node"></div><h3>Verify</h3><p>What is the source, context, and independent support?</p></div>
-        <div class="process-step reveal-up delay-3"><span class="process-number">04</span><div class="process-node"></div><h3>Assess</h3><p>What is known, uncertain, or still missing?</p></div>
-        <div class="process-step reveal-up delay-4"><span class="process-number">05</span><div class="process-node"></div><h3>Explain</h3><p>How can the findings be communicated clearly?</p></div>
+      <div class="toolkit reveal">
+        <div class="toolkit-intro"><div class="eyebrow"><span class="eyebrow-line"></span> CURRENT TOOLKIT</div><h3>Things I use<br>to <em>get there.</em></h3><p>These are tools and areas I've used across coursework, research, and projects. Click one to see where it fits.</p></div>
+        <div class="toolkit-interactive">
+          <div class="tool-chips" role="group" aria-label="Skills and tools">
+            <button class="tool-chip active" data-tool="python" type="button">Python</button>
+            <button class="tool-chip" data-tool="excel" type="button">Advanced Excel</button>
+            <button class="tool-chip" data-tool="statistics" type="button">DOE &amp; Statistics</button>
+            <button class="tool-chip" data-tool="deep" type="button">Deep Learning</button>
+            <button class="tool-chip" data-tool="operations" type="button">Operations</button>
+            <button class="tool-chip" data-tool="collaboration" type="button">Teamwork</button>
+          </div>
+          <div class="tool-explain"><span class="tool-index" id="toolIndex">01 / 06</span><p id="toolText" aria-live="polite">I use Python for data processing and statistical analysis in research work.</p><span class="tool-decoration">↗</span></div>
+        </div>
       </div>
-      <div class="ethics-note reveal-up"><div class="ethics-symbol">◎</div><div><span>NON-NEGOTIABLE</span><strong>Responsible research is better research.</strong><p>Lawful scope, privacy, source traceability, and honest uncertainty are not optional extras. They are part of the method.</p></div></div>
     </section>
 
-    <section class="role-section section-pad">
-      <div class="role-eyebrow reveal-up"><span>05 / WHY OSINT</span><span>APA INTELLIGENCE SOLUTIONS — APPLICATION FOCUS</span></div>
-      <div class="role-content reveal-up"><p class="eyebrow">THE ROLE I’M WORKING TOWARDS</p><h2>I want to make<br>information <em>useful.</em></h2><div class="role-bottom"><p>The OSINT Analyst opportunity at Apa Intelligence Solutions brings together the things I’m most interested in: research, verification, analytical thinking, and clear reporting. I’m ready to bring a strong learning mindset, technical curiosity, and careful work habits to a team where accuracy matters.</p><a class="button button-dark" href="#contact">Let's connect <span>↗</span></a></div></div>
-      <div class="role-decor" aria-hidden="true">AF<span>／</span>OSINT</div>
+    <section class="contact-section" id="contact">
+      <div class="contact-inner section-shell">
+        <div class="contact-topline reveal"><span>THE NEXT GOOD THING STARTS WITH A CONVERSATION.</span><span>04 / SAY HELLO</span></div>
+        <h2 class="contact-title reveal">Have something<br>interesting <span>in mind?</span></h2>
+        <div class="contact-bottom reveal">
+          <p>I'm always glad to connect with people who enjoy thoughtful work, practical ideas, and learning by doing.</p>
+          <a class="contact-mail magnetic" href="mailto:abid.faisal.135@gmail.com">Let's talk <span>↗</span></a>
+        </div>
+        <div class="contact-links reveal"><a href="mailto:abid.faisal.135@gmail.com">ABID.FAISAL.135@GMAIL.COM</a><a href="https://www.linkedin.com/in/abid-faisal-/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><span>BASED IN BANGLADESH</span></div>
+      </div>
     </section>
-
-    <footer class="contact-section section-pad" id="contact">
-      <div class="section-kicker"><span>06 / GET IN TOUCH</span><i></i><span>CONTACT & CONNECTION</span></div>
-      <div class="contact-main reveal-up"><div><p class="eyebrow">HAVE A QUESTION OR AN OPPORTUNITY?</p><h2>Let’s start<br><em>a conversation.</em></h2></div><div class="contact-aside"><p>I’d be glad to discuss my research, projects, and interest in the OSINT Analyst role.</p><a class="email-link" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com <span>↗</span></a><p class="contact-placeholder">Replace the email address with your real contact before publishing.</p></div></div>
-      <div class="footer-bottom"><a class="identity footer-identity" href="#home"><span class="identity-mark">AF<span>·</span></span><span class="identity-name">ABID FAISAL<small>RESEARCH & INTELLIGENCE</small></span></a><span>BUILT WITH CURIOSITY. GROUNDED IN EVIDENCE.</span><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
-    </footer>
   </main>
-  <script src="script.js"></script>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home">AF<span>.</span></a><span>MADE WITH CURIOSITY &amp; A LITTLE BIT OF COFFEE.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
